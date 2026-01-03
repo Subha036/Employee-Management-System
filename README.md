@@ -1,7 +1,6 @@
-<<<<<<< HEAD
+
 # Employee-Management-System
-=======
-# Employee Management System
+
 
 A full-stack MERN (MongoDB, Express, React, Node.js) application for managing employees with a modern UI built using Bootstrap and custom CSS.
 
@@ -192,7 +191,7 @@ This separation ensures clean code, easy testing, and maintainability.
 
 ## Features Implemented
 
-✅ Login page matching screenshot
+✅ Login page 
 ✅ Add Employee form with two-column layout
 ✅ Employee table with search functionality
 ✅ Action buttons (View, Edit, Salary, Leave) with proper colors
